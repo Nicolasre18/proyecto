@@ -1,0 +1,35 @@
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+*.war.original
+*.log
+
+# Base de datos local HSQLDB
+data/
+*.script
+*.data
+*.backup
+*.lck
+data/*.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+~$*
